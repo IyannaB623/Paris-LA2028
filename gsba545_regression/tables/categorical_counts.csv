@@ -1,0 +1,249 @@
+sample,variable,category,observations,share_pct
+full_valid,room_type,entire_home,18896,89.24995276780653
+full_valid,room_type,private_room,1944,9.181938409219724
+full_valid,room_type,hotel_room,246,1.161911959191385
+full_valid,room_type,shared_room,86,0.40619686378235403
+full_valid,listing_type,Entire rental unit,17406,82.21235594180993
+full_valid,listing_type,Private room in rental unit,1182,5.582845267334215
+full_valid,listing_type,Entire condo,806,3.8069147931229925
+full_valid,listing_type,Room in boutique hotel,338,1.5964481390515775
+full_valid,listing_type,Entire loft,306,1.4453051199697713
+full_valid,listing_type,Room in hotel,244,1.152465520498772
+full_valid,listing_type,Private room in bed and breakfast,136,0.6423578310976762
+full_valid,listing_type,Entire serviced apartment,124,0.5856791989419988
+full_valid,listing_type,Private room in condo,102,0.4817683733232571
+full_valid,listing_type,Entire home,84,0.3967504250897412
+full_valid,listing_type,Entire townhouse,64,0.3022860381636123
+full_valid,listing_type,Private room in townhouse,40,0.1889287738522577
+full_valid,listing_type,Shared room in rental unit,38,0.17948233515964482
+full_valid,listing_type,Room in aparthotel,32,0.15114301908180616
+full_valid,listing_type,Private room in hostel,32,0.15114301908180616
+full_valid,listing_type,Private room in loft,28,0.1322501416965804
+full_valid,listing_type,Shared room in hostel,24,0.11335726431135462
+full_valid,listing_type,Entire vacation home,22,0.10391082561874174
+full_valid,listing_type,Private room in home,22,0.10391082561874174
+full_valid,listing_type,Private room in casa particular,16,0.07557150954090308
+full_valid,listing_type,Tiny home,14,0.0661250708482902
+full_valid,listing_type,Entire place,14,0.0661250708482902
+full_valid,listing_type,Entire guest suite,12,0.05667863215567731
+full_valid,listing_type,Private room in guesthouse,12,0.05667863215567731
+full_valid,listing_type,Shared room in hotel,12,0.05667863215567731
+full_valid,listing_type,Entire guesthouse,8,0.03778575477045154
+full_valid,listing_type,Private room in guest suite,6,0.028339316077838655
+full_valid,listing_type,Room in serviced apartment,6,0.028339316077838655
+full_valid,listing_type,Boat,6,0.028339316077838655
+full_valid,listing_type,Private room in serviced apartment,6,0.028339316077838655
+full_valid,listing_type,Entire villa,4,0.01889287738522577
+full_valid,listing_type,Shared room in loft,4,0.01889287738522577
+full_valid,listing_type,Shared room in condo,4,0.01889287738522577
+full_valid,listing_type,Shared room in boutique hotel,4,0.01889287738522577
+full_valid,listing_type,Private room in boat,4,0.01889287738522577
+full_valid,listing_type,Private room in nature lodge,2,0.009446438692612885
+full_valid,listing_type,Room in bed and breakfast,2,0.009446438692612885
+full_valid,listing_type,Treehouse,2,0.009446438692612885
+full_valid,listing_type,Entire home/apt,2,0.009446438692612885
+full_valid,listing_type,Entire apartment,2,0.009446438692612885
+full_valid,neighborhood,18th Arrondissement,2244,10.598904213111657
+full_valid,neighborhood,11th Arrondissement,1800,8.501794823351597
+full_valid,neighborhood,15th Arrondissement,1522,7.1887398450784055
+full_valid,neighborhood,10th Arrondissement,1452,6.858114490836955
+full_valid,neighborhood,17th Arrondissement,1240,5.856791989419989
+full_valid,neighborhood,16th Arrondissement,1174,5.545059512563763
+full_valid,neighborhood,20th Arrondissement,1054,4.97827319100699
+full_valid,neighborhood,3rd Arrondissement,1044,4.931040997543926
+full_valid,neighborhood,19th Arrondissement,1020,4.817683733232571
+full_valid,neighborhood,9th Arrondissement,986,4.657094275458152
+full_valid,neighborhood,2nd Arrondissement,848,4.005290005667863
+full_valid,neighborhood,<MISSING>,794,3.750236160967315
+full_valid,neighborhood,14th Arrondissement,716,3.381825051955413
+full_valid,neighborhood,12th Arrondissement,710,3.353485735877574
+full_valid,neighborhood,5th Arrondissement,696,3.287360665029284
+full_valid,neighborhood,8th Arrondissement of Paris,692,3.268467787644058
+full_valid,neighborhood,4th Arrondissement,688,3.2495749102588323
+full_valid,neighborhood,13th Arrondissement,658,3.107878329869639
+full_valid,neighborhood,6th Arrondissement,620,2.9283959947099945
+full_valid,neighborhood,7th Arrondissement,616,2.9095031173247685
+full_valid,neighborhood,1st Arrondissement,576,2.720574343472511
+full_valid,neighborhood,Quartier Saint-Georges,8,0.03778575477045154
+full_valid,neighborhood,Quartier de la Chaussée-d'Antin,8,0.03778575477045154
+full_valid,neighborhood,Quartier de Grenelle,6,0.028339316077838655
+top1_trimmed,room_type,entire_home,18684,89.1412213740458
+top1_trimmed,room_type,private_room,1944,9.274809160305344
+top1_trimmed,room_type,hotel_room,246,1.1736641221374047
+top1_trimmed,room_type,shared_room,86,0.41030534351145037
+top1_trimmed,listing_type,Entire rental unit,17219,82.15171755725191
+top1_trimmed,listing_type,Private room in rental unit,1182,5.6393129770992365
+top1_trimmed,listing_type,Entire condo,804,3.83587786259542
+top1_trimmed,listing_type,Room in boutique hotel,338,1.6125954198473282
+top1_trimmed,listing_type,Entire loft,300,1.4312977099236641
+top1_trimmed,listing_type,Room in hotel,244,1.1641221374045803
+top1_trimmed,listing_type,Private room in bed and breakfast,136,0.648854961832061
+top1_trimmed,listing_type,Entire serviced apartment,121,0.5772900763358778
+top1_trimmed,listing_type,Private room in condo,102,0.4866412213740458
+top1_trimmed,listing_type,Entire home,80,0.3816793893129771
+top1_trimmed,listing_type,Entire townhouse,60,0.2862595419847328
+top1_trimmed,listing_type,Private room in townhouse,40,0.19083969465648856
+top1_trimmed,listing_type,Shared room in rental unit,38,0.18129770992366412
+top1_trimmed,listing_type,Room in aparthotel,32,0.15267175572519084
+top1_trimmed,listing_type,Private room in hostel,32,0.15267175572519084
+top1_trimmed,listing_type,Private room in loft,28,0.13358778625954199
+top1_trimmed,listing_type,Shared room in hostel,24,0.11450381679389313
+top1_trimmed,listing_type,Entire vacation home,22,0.1049618320610687
+top1_trimmed,listing_type,Private room in home,22,0.1049618320610687
+top1_trimmed,listing_type,Private room in casa particular,16,0.07633587786259542
+top1_trimmed,listing_type,Tiny home,14,0.06679389312977099
+top1_trimmed,listing_type,Entire place,14,0.06679389312977099
+top1_trimmed,listing_type,Entire guest suite,12,0.05725190839694656
+top1_trimmed,listing_type,Private room in guesthouse,12,0.05725190839694656
+top1_trimmed,listing_type,Shared room in hotel,12,0.05725190839694656
+top1_trimmed,listing_type,Entire guesthouse,8,0.03816793893129771
+top1_trimmed,listing_type,Private room in guest suite,6,0.02862595419847328
+top1_trimmed,listing_type,Room in serviced apartment,6,0.02862595419847328
+top1_trimmed,listing_type,Private room in serviced apartment,6,0.02862595419847328
+top1_trimmed,listing_type,Shared room in loft,4,0.019083969465648856
+top1_trimmed,listing_type,Shared room in condo,4,0.019083969465648856
+top1_trimmed,listing_type,Shared room in boutique hotel,4,0.019083969465648856
+top1_trimmed,listing_type,Boat,4,0.019083969465648856
+top1_trimmed,listing_type,Private room in boat,4,0.019083969465648856
+top1_trimmed,listing_type,Private room in nature lodge,2,0.009541984732824428
+top1_trimmed,listing_type,Room in bed and breakfast,2,0.009541984732824428
+top1_trimmed,listing_type,Treehouse,2,0.009541984732824428
+top1_trimmed,listing_type,Entire home/apt,2,0.009541984732824428
+top1_trimmed,listing_type,Entire apartment,2,0.009541984732824428
+top1_trimmed,neighborhood,18th Arrondissement,2240,10.687022900763358
+top1_trimmed,neighborhood,11th Arrondissement,1794,8.55916030534351
+top1_trimmed,neighborhood,15th Arrondissement,1518,7.24236641221374
+top1_trimmed,neighborhood,10th Arrondissement,1444,6.8893129770992365
+top1_trimmed,neighborhood,17th Arrondissement,1238,5.906488549618321
+top1_trimmed,neighborhood,16th Arrondissement,1152,5.4961832061068705
+top1_trimmed,neighborhood,20th Arrondissement,1054,5.028625954198473
+top1_trimmed,neighborhood,3rd Arrondissement,1032,4.923664122137405
+top1_trimmed,neighborhood,19th Arrondissement,1016,4.847328244274809
+top1_trimmed,neighborhood,9th Arrondissement,979,4.6708015267175576
+top1_trimmed,neighborhood,2nd Arrondissement,834,3.9790076335877864
+top1_trimmed,neighborhood,<MISSING>,794,3.7881679389312977
+top1_trimmed,neighborhood,14th Arrondissement,712,3.3969465648854964
+top1_trimmed,neighborhood,12th Arrondissement,707,3.3730916030534353
+top1_trimmed,neighborhood,5th Arrondissement,690,3.2919847328244276
+top1_trimmed,neighborhood,4th Arrondissement,684,3.263358778625954
+top1_trimmed,neighborhood,8th Arrondissement of Paris,669,3.191793893129771
+top1_trimmed,neighborhood,13th Arrondissement,658,3.1393129770992365
+top1_trimmed,neighborhood,6th Arrondissement,591,2.8196564885496183
+top1_trimmed,neighborhood,7th Arrondissement,578,2.7576335877862594
+top1_trimmed,neighborhood,1st Arrondissement,556,2.6526717557251906
+top1_trimmed,neighborhood,Quartier Saint-Georges,8,0.03816793893129771
+top1_trimmed,neighborhood,Quartier de la Chaussée-d'Antin,8,0.03816793893129771
+top1_trimmed,neighborhood,Quartier de Grenelle,4,0.019083969465648856
+balanced_full_valid,room_type,entire_home,8372,86.95471541337764
+balanced_full_valid,room_type,private_room,1016,10.552555047777316
+balanced_full_valid,room_type,hotel_room,200,2.077274615704196
+balanced_full_valid,room_type,shared_room,40,0.4154549231408392
+balanced_full_valid,listing_type,Entire rental unit,7408,76.94225176568342
+balanced_full_valid,listing_type,Private room in rental unit,548,5.691732447029497
+balanced_full_valid,listing_type,Entire condo,516,5.359368508516826
+balanced_full_valid,listing_type,Room in boutique hotel,288,2.9912754466140425
+balanced_full_valid,listing_type,Entire loft,232,2.4096385542168677
+balanced_full_valid,listing_type,Room in hotel,144,1.4956377233070213
+balanced_full_valid,listing_type,Entire serviced apartment,92,0.9555463232239302
+balanced_full_valid,listing_type,Private room in condo,60,0.6231823847112589
+balanced_full_valid,listing_type,Private room in bed and breakfast,60,0.6231823847112589
+balanced_full_valid,listing_type,Entire townhouse,44,0.45700041545492315
+balanced_full_valid,listing_type,Private room in townhouse,28,0.29081844619858743
+balanced_full_valid,listing_type,Private room in hostel,28,0.29081844619858743
+balanced_full_valid,listing_type,Shared room in hostel,20,0.2077274615704196
+balanced_full_valid,listing_type,Entire home,20,0.2077274615704196
+balanced_full_valid,listing_type,Private room in loft,20,0.2077274615704196
+balanced_full_valid,listing_type,Entire vacation home,16,0.1661819692563357
+balanced_full_valid,listing_type,Entire guest suite,12,0.12463647694225176
+balanced_full_valid,listing_type,Shared room in rental unit,12,0.12463647694225176
+balanced_full_valid,listing_type,Tiny home,8,0.08309098462816784
+balanced_full_valid,listing_type,Private room in home,8,0.08309098462816784
+balanced_full_valid,listing_type,Private room in casa particular,8,0.08309098462816784
+balanced_full_valid,listing_type,Private room in guesthouse,8,0.08309098462816784
+balanced_full_valid,listing_type,Room in aparthotel,8,0.08309098462816784
+balanced_full_valid,listing_type,Entire place,8,0.08309098462816784
+balanced_full_valid,listing_type,Shared room in loft,4,0.04154549231408392
+balanced_full_valid,listing_type,Entire guesthouse,4,0.04154549231408392
+balanced_full_valid,listing_type,Shared room in boutique hotel,4,0.04154549231408392
+balanced_full_valid,listing_type,Room in serviced apartment,4,0.04154549231408392
+balanced_full_valid,listing_type,Private room in boat,4,0.04154549231408392
+balanced_full_valid,listing_type,Private room in serviced apartment,4,0.04154549231408392
+balanced_full_valid,listing_type,Boat,4,0.04154549231408392
+balanced_full_valid,listing_type,Private room in guest suite,4,0.04154549231408392
+balanced_full_valid,neighborhood,18th Arrondissement,984,10.220191109264645
+balanced_full_valid,neighborhood,11th Arrondissement,876,9.098462816784378
+balanced_full_valid,neighborhood,15th Arrondissement,692,7.187370170336519
+balanced_full_valid,neighborhood,10th Arrondissement,636,6.605733277939343
+balanced_full_valid,neighborhood,17th Arrondissement,560,5.816368923971749
+balanced_full_valid,neighborhood,3rd Arrondissement,540,5.608641462401329
+balanced_full_valid,neighborhood,20th Arrondissement,532,5.525550477773161
+balanced_full_valid,neighborhood,16th Arrondissement,496,5.1516410469464065
+balanced_full_valid,neighborhood,9th Arrondissement,492,5.110095554632323
+balanced_full_valid,neighborhood,2nd Arrondissement,436,4.528458662235147
+balanced_full_valid,neighborhood,19th Arrondissement,428,4.4453676776069795
+balanced_full_valid,neighborhood,4th Arrondissement,372,3.8637307852098046
+balanced_full_valid,neighborhood,5th Arrondissement,372,3.8637307852098046
+balanced_full_valid,neighborhood,14th Arrondissement,348,3.6144578313253013
+balanced_full_valid,neighborhood,6th Arrondissement,348,3.6144578313253013
+balanced_full_valid,neighborhood,8th Arrondissement of Paris,332,3.4482758620689653
+balanced_full_valid,neighborhood,1st Arrondissement,304,3.157457415870378
+balanced_full_valid,neighborhood,12th Arrondissement,304,3.157457415870378
+balanced_full_valid,neighborhood,7th Arrondissement,304,3.157457415870378
+balanced_full_valid,neighborhood,13th Arrondissement,268,2.7835479850436227
+balanced_full_valid,neighborhood,Quartier de la Chaussée-d'Antin,4,0.04154549231408392
+balanced_trimmed,room_type,entire_home,8152,86.64965986394557
+balanced_trimmed,room_type,private_room,1016,10.799319727891156
+balanced_trimmed,room_type,hotel_room,200,2.1258503401360542
+balanced_trimmed,room_type,shared_room,40,0.42517006802721086
+balanced_trimmed,listing_type,Entire rental unit,7204,76.57312925170068
+balanced_trimmed,listing_type,Private room in rental unit,548,5.824829931972789
+balanced_trimmed,listing_type,Entire condo,516,5.48469387755102
+balanced_trimmed,listing_type,Room in boutique hotel,288,3.061224489795918
+balanced_trimmed,listing_type,Entire loft,228,2.423469387755102
+balanced_trimmed,listing_type,Room in hotel,144,1.530612244897959
+balanced_trimmed,listing_type,Entire serviced apartment,88,0.935374149659864
+balanced_trimmed,listing_type,Private room in condo,60,0.6377551020408163
+balanced_trimmed,listing_type,Private room in bed and breakfast,60,0.6377551020408163
+balanced_trimmed,listing_type,Entire townhouse,40,0.42517006802721086
+balanced_trimmed,listing_type,Private room in townhouse,28,0.2976190476190476
+balanced_trimmed,listing_type,Private room in hostel,28,0.2976190476190476
+balanced_trimmed,listing_type,Shared room in hostel,20,0.21258503401360543
+balanced_trimmed,listing_type,Entire home,20,0.21258503401360543
+balanced_trimmed,listing_type,Private room in loft,20,0.21258503401360543
+balanced_trimmed,listing_type,Entire vacation home,16,0.17006802721088435
+balanced_trimmed,listing_type,Entire guest suite,12,0.12755102040816327
+balanced_trimmed,listing_type,Shared room in rental unit,12,0.12755102040816327
+balanced_trimmed,listing_type,Tiny home,8,0.08503401360544217
+balanced_trimmed,listing_type,Private room in home,8,0.08503401360544217
+balanced_trimmed,listing_type,Private room in casa particular,8,0.08503401360544217
+balanced_trimmed,listing_type,Private room in guesthouse,8,0.08503401360544217
+balanced_trimmed,listing_type,Room in aparthotel,8,0.08503401360544217
+balanced_trimmed,listing_type,Entire place,8,0.08503401360544217
+balanced_trimmed,listing_type,Shared room in loft,4,0.04251700680272109
+balanced_trimmed,listing_type,Entire guesthouse,4,0.04251700680272109
+balanced_trimmed,listing_type,Shared room in boutique hotel,4,0.04251700680272109
+balanced_trimmed,listing_type,Room in serviced apartment,4,0.04251700680272109
+balanced_trimmed,listing_type,Private room in boat,4,0.04251700680272109
+balanced_trimmed,listing_type,Private room in serviced apartment,4,0.04251700680272109
+balanced_trimmed,listing_type,Private room in guest suite,4,0.04251700680272109
+balanced_trimmed,neighborhood,18th Arrondissement,984,10.459183673469388
+balanced_trimmed,neighborhood,11th Arrondissement,864,9.183673469387756
+balanced_trimmed,neighborhood,15th Arrondissement,688,7.312925170068027
+balanced_trimmed,neighborhood,10th Arrondissement,628,6.675170068027211
+balanced_trimmed,neighborhood,17th Arrondissement,556,5.909863945578231
+balanced_trimmed,neighborhood,20th Arrondissement,532,5.654761904761905
+balanced_trimmed,neighborhood,3rd Arrondissement,524,5.569727891156463
+balanced_trimmed,neighborhood,9th Arrondissement,484,5.144557823129252
+balanced_trimmed,neighborhood,16th Arrondissement,480,5.1020408163265305
+balanced_trimmed,neighborhood,19th Arrondissement,424,4.506802721088436
+balanced_trimmed,neighborhood,2nd Arrondissement,416,4.421768707482993
+balanced_trimmed,neighborhood,5th Arrondissement,372,3.954081632653061
+balanced_trimmed,neighborhood,4th Arrondissement,364,3.869047619047619
+balanced_trimmed,neighborhood,14th Arrondissement,348,3.6989795918367347
+balanced_trimmed,neighborhood,8th Arrondissement of Paris,316,3.358843537414966
+balanced_trimmed,neighborhood,6th Arrondissement,316,3.358843537414966
+balanced_trimmed,neighborhood,12th Arrondissement,300,3.188775510204082
+balanced_trimmed,neighborhood,7th Arrondissement,272,2.891156462585034
+balanced_trimmed,neighborhood,13th Arrondissement,268,2.848639455782313
+balanced_trimmed,neighborhood,1st Arrondissement,268,2.848639455782313
+balanced_trimmed,neighborhood,Quartier de la Chaussée-d'Antin,4,0.04251700680272109

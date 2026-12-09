@@ -1,0 +1,41 @@
+variable,scope,data_type,definition,study_missing_n,study_missing_pct,source_missing_n,source_missing_pct
+listing_id,source,int64,Listing identifier (source field; unique listing key).,0,0.0,0.0,0.0
+listing_type,source,str,Listing/property type label (exact source coding definition unavailable).,0,0.0,0.0,0.0
+room_type,source,str,Room type label (exact source coding definition unavailable).,0,0.0,0.0,0.0
+latitude,source,float64,Latitude coordinate (inferred from field name).,0,0.0,0.0,0.0
+longitude,source,float64,Longitude coordinate (inferred from field name).,0,0.0,0.0,0.0
+bedrooms,source,float64,Bedroom count (source field; six study rows have values above 10).,2814,13.291139240506327,36098.0,13.428616069103544
+country,source,str,Country label.,0,0.0,0.0,0.0
+currency,source,str,Currency code; all study rows contain EUR.,0,0.0,0.0,0.0
+neighborhood,source,str,Neighborhood label; exact geographic boundary definition unavailable.,794,3.750236160967315,10685.0,3.9748673804191745
+month_date,source,datetime64[us],"First date of the monthly record, verified from observed values.",0,0.0,0.0,0.0
+available_days,source,int64,Days classified as available (field name; source semantics unavailable).,0,0.0,0.0,0.0
+unavailable_days,source,int64,Days classified as unavailable (does not establish booked versus blocked).,0,0.0,0.0,0.0
+occupancy,source,float64,"Source-reported occupancy fraction. It equals unavailable_days/month length to stored precision, but booked versus blocked nights are unresolved. Current Paris AirROI schema distinguishes reserved/vacant and adjusted occupancy; exact older mapping is unavailable.",0,0.0,0.0,0.0
+avg_daily_rate,source,float64,Source average daily rate; units/currency relationship to native field undocumented.,0,0.0,0.0,0.0
+native_avg_daily_rate,source,float64,"Source native average daily rate; treated as EUR because currency=EUR, subject to field-definition caveat.",0,0.0,0.0,0.0
+revenue,source,float64,Source revenue field; calculation and currency semantics unavailable.,0,0.0,0.0,0.0
+native_revenue,source,float64,Source native revenue field; not used as a regression control.,0,0.0,0.0,0.0
+active,source,bool,Source monthly active flag; exact definition unavailable.,0,0.0,0.0,0.0
+booking_lead_time_avg,source,float64,Average booking lead time by field name; 66.0% missing in study window.,13974,66.00226714528623,200907.0,74.73829488047498
+length_of_stay_avg,source,float64,Average length of stay by field name; 66.0% missing in study window.,13974,66.00226714528623,200907.0,74.73829488047498
+booked_rate_avg,source,float64,Average booked rate by field name; all zero-occupancy rows are missing.,8801,41.569053466842995,129682.0,48.24227904796625
+revpar,source,float64,RevPAR-style source metric by field name; exact formula and units unavailable.,0,0.0,0.0,0.0
+native_revpar,source,float64,Native RevPAR-style source metric; exact formula and units unavailable.,0,0.0,0.0,0.0
+year,derived,int,Calendar year extracted from month_date.,0,0.0,,
+period,derived,category,July-August 2023 or July-August 2024 label.,0,0.0,,
+month,derived,category,Month name extracted from month_date.,0,0.0,,
+period_2024,derived,0/1,1 for July-August 2024; 0 for July-August 2023.,0,0.0,,
+olympic_2024,derived,0/1,Regression indicator: 1 for July-August 2024; 0 for July-August 2023.,0,0.0,,
+occupancy_pp,derived,percentage points,Reported occupancy multiplied by 100; outcome scale.,0,0.0,,
+price_100,derived,€100 units (assumed EUR),native_avg_daily_rate divided by 100; uncentered price.,0,0.0,,
+price_100_c,derived,€100 units from median,(native_avg_daily_rate - €163.00) / 100; pooled full-valid median centered.,0,0.0,,
+price_alt_100,derived,100 source units,avg_daily_rate divided by 100; alternative source rate with currency meaning unresolved.,0,0.0,,
+entire_home,derived,0/1,1 for room_type == entire_home; 0 otherwise.,0,0.0,,
+august,derived,0/1,1 for August; 0 for July.,0,0.0,,
+price_100:olympic_2024,derived,interaction,Uncentered native price per €100 multiplied by 2024 indicator.,0,0.0,,
+price_100_c:olympic_2024,derived,interaction,Centered native price per €100 multiplied by 2024 indicator.,0,0.0,,
+price_100_x_2024,derived,interaction,Uncentered native price per €100 multiplied by 2024; numerical correlation helper.,0,0.0,,
+price_above_pooled_q99,derived,boolean,Native price exceeds pooled full-valid 99th percentile €1090.58.,0,0.0,,
+C(neighborhood),derived,categorical contrasts,Neighborhood fixed categorical indicators; reference category selected by Patsy.,0,0.0,,
+price × olympic_2024,derived,interaction,Price units multiplied by 2024 indicator; difference in 2024 and 2023 price slopes.,0,0.0,,

@@ -1,0 +1,57 @@
+sample,term,vif,condition_number
+full_valid_common_complete_case,C(neighborhood)[T.11th Arrondissement],2.035539555793523,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.12th Arrondissement],1.4195172249744432,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.13th Arrondissement],1.3996916433031659,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.14th Arrondissement],1.426684713655456,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.15th Arrondissement],1.8679593149235711,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.16th Arrondissement],1.7214201962055635,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.17th Arrondissement],1.7313702202343786,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.18th Arrondissement],2.297314343292496,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.19th Arrondissement],1.6235895356664642,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.1st Arrondissement],1.3794691077416052,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.20th Arrondissement],1.6483964395025175,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.2nd Arrondissement],1.5124888631695654,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.3rd Arrondissement],1.6247949768102068,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.4th Arrondissement],1.4326245348738442,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.5th Arrondissement],1.4260176867417582,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.6th Arrondissement],1.3766391019115851,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.7th Arrondissement],1.4236482753119974,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.8th Arrondissement of Paris],1.4464908657101472,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.9th Arrondissement],1.6203904227944903,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.Quartier Saint-Georges],1.0060138750053098,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.Quartier de Grenelle],1.0054097402732443,182.1250057654005
+full_valid_common_complete_case,C(neighborhood)[T.Quartier de la Chaussée-d'Antin],1.0061382247004842,182.1250057654005
+full_valid_common_complete_case,price_100_c,2.803654494958736,182.1250057654005
+full_valid_common_complete_case,olympic_2024,1.1196975411138976,182.1250057654005
+full_valid_common_complete_case,entire_home,1.0232588495561739,182.1250057654005
+full_valid_common_complete_case,price_100_c:olympic_2024,2.7570726904686147,182.1250057654005
+full_valid_common_complete_case,august,1.0007585619689336,182.1250057654005
+full_valid_common_complete_case,bedrooms,1.1415179020181774,182.1250057654005
+top1_trimmed_common_complete_case,C(neighborhood)[T.11th Arrondissement],2.0368876109288956,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.12th Arrondissement],1.4204532680662076,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.13th Arrondissement],1.4027100383883717,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.14th Arrondissement],1.4266724209373536,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.15th Arrondissement],1.8701766574091858,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.16th Arrondissement],1.7092117527980637,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.17th Arrondissement],1.7350045746859672,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.18th Arrondissement],2.303478817053224,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.19th Arrondissement],1.6278485363134434,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.1st Arrondissement],1.3721801369228666,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.20th Arrondissement],1.6560612324684476,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.2nd Arrondissement],1.509384422502661,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.3rd Arrondissement],1.6257423043693606,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.4th Arrondissement],1.4361790121081828,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.5th Arrondissement],1.4252626362084693,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.6th Arrondissement],1.3530497452269912,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.7th Arrondissement],1.3898304109355273,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.8th Arrondissement of Paris],1.437491038631196,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.9th Arrondissement],1.6228615278162586,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.Quartier Saint-Georges],1.006094331488425,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.Quartier de Grenelle],1.0032573380104695,181.93097799717404
+top1_trimmed_common_complete_case,C(neighborhood)[T.Quartier de la Chaussée-d'Antin],1.0063942918340474,181.93097799717404
+top1_trimmed_common_complete_case,price_100_c,3.5564440324496944,181.93097799717404
+top1_trimmed_common_complete_case,olympic_2024,1.1465323822028006,181.93097799717404
+top1_trimmed_common_complete_case,entire_home,1.0236968525903325,181.93097799717404
+top1_trimmed_common_complete_case,price_100_c:olympic_2024,3.356774203046261,181.93097799717404
+top1_trimmed_common_complete_case,august,1.0013306247757774,181.93097799717404
+top1_trimmed_common_complete_case,bedrooms,1.1663934127740503,181.93097799717404
